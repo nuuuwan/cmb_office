@@ -1,0 +1,2 @@
+class PastDeparture(ValueError):
+    pass
